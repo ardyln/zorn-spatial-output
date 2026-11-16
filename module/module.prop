@@ -1,0 +1,6 @@
+id=zorn-spatial-output
+name=Spatial output for zorn
+version=v1.0
+versionCode=1
+author=ardyln
+description=Adds the stock "spatial output" (AUDIO_OUTPUT_FLAG_SPATIALIZER) and its routes to the ROM's audio policy, so Android's Spatializer (Dolby) works on headphones and Bluetooth. Disable or remove to undo.
